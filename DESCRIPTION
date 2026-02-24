@@ -1,0 +1,19 @@
+Package: microarrayGLM
+Type: Package
+Title: Gene-by-Gene GLM Modeling for Microarray Data
+Version: 0.1.0
+Authors@R: person("Javiera", "Maldonado", email = "jamaldonado2018@udec.cl", role = c("aut", "cre"))
+Description: Provides lightweight functions for gene-wise binomial and
+    multinomial generalized linear modeling with intensity and variance-based
+    filtering for microarray expression data. Designed for reproducible
+    statistical workflows and educational applications.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    stats,
+    nnet
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
